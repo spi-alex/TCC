@@ -1,0 +1,18 @@
+@"
+venv/
+env/
+__pycache__/
+*.pyc
+data/originals/*
+data/degraded/*
+data/hashes/*
+outputs/*
+!data/originals/.gitkeep
+!data/degraded/.gitkeep
+!data/hashes/.gitkeep
+!outputs/.gitkeep
+"@ | Set-Content .gitignore -Encoding utf8
+
+# mantém as pastas vazias no repositório
+"originals","degraded","hashes" | ForEach-Object { New-Item "data\$_\.gitkeep" -ItemType File -Force | Out-Null }
+New-Item outputs\.gitkeep -ItemType File -Force | Out-Null
