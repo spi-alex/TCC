@@ -15,4 +15,9 @@ outputs/*
 
 # mantém as pastas vazias no repositório
 "originals","degraded","hashes" | ForEach-Object { New-Item "data\$_\.gitkeep" -ItemType File -Force | Out-Null }
-New-Item outputs\.gitkeep -ItemType File -Force | Out-Null
+New-Item outputs\.gitkeep -ItemType File -Force | Out-Nulldata/documentacao_banco_imagens.csv
+docs/
+data/documentacao_banco_imagens.csv
+docs/
+data/documentacao_banco_imagens.csv
+docs/
