@@ -171,5 +171,4 @@ implementa. Isso é proposital: quando você for escrever o capítulo de
 Metodologia com os resultados finais, pode usar o próprio código como
 checklist do que já foi descrito no texto e do que ainda precisa ser
 alinhado entre os dois documentos.
-# TCC
-# TCC
+
