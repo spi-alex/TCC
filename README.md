@@ -164,11 +164,3 @@ implementados aqui — são os próximos passos do seu cronograma:
 7. Adicionar o teste de Friedman.
 8. Só então avançar para as camadas 2 e 3.
 
-## Uma observação sobre o código
-
-Cada função tem uma referência, em comentário, à seção do TCC que ela
-implementa. Isso é proposital: quando você for escrever o capítulo de
-Metodologia com os resultados finais, pode usar o próprio código como
-checklist do que já foi descrito no texto e do que ainda precisa ser
-alinhado entre os dois documentos.
-
